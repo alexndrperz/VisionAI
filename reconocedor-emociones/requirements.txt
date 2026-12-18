@@ -1,0 +1,4 @@
+opencv-python>=4.10,<5
+onnxruntime>=1.19,<2
+numpy>=1.26,<3
+PySide6-Essentials>=6.8,<7
